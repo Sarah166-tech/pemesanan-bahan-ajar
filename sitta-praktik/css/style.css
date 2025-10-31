@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* LOGIN */
+.login-page {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  width: 300px;
+  text-align: center;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #0077b6;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #023e8a;
+}
+
+.links a {
+  color: #0077b6;
+  text-decoration: none;
+}
+
+.modal.hidden { display: none; }
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* DASHBOARD */
+.dashboard-page {
+  background: #f4f6f8;
+  min-height: 100vh;
+}
+.dashboard-header {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.dashboard-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  text-align: center;
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+.menu-card {
+  background: white;
+  padding: 1.2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-decoration: none;
+  color: #0077b6;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.menu-card:hover {
+  background: #0077b6;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* TRACKING */
+.tracking-container {
+  text-align: center;
+  margin-top: 2rem;
+}
+#hasilTracking {
+  margin-top: 1.5rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 80%;
+  margin-inline: auto;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* STOK */
+.stok-container {
+  width: 90%;
+  margin: 2rem auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: white;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+th {
+  background: #0077b6;
+  color: white;
+}
+form input, form button {
+  margin: 6px;
+}

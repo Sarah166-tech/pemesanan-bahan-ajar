@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tracking | SITTA UT</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="tracking-page">
+  <header class="page-header">
+    <h2>Tracking Pengiriman Bahan Ajar</h2>
+  </header>
+
+  <main class="tracking-container">
+    <input type="text" id="nomorDO" placeholder="Masukkan Nomor Delivery Order">
+    <button id="btnCari">Cari</button>
+
+    <div id="hasilTracking" class="hasil hidden">
+      <h3>Hasil Tracking</h3>
+      <p><strong>Nama:</strong> <span id="nama"></span></p>
+      <p><strong>Status:</strong> <span id="status"></span></p>
+      <p><strong>Ekspedisi:</strong> <span id="ekspedisi"></span></p>
+      <p><strong>Tanggal Kirim:</strong> <span id="tanggal"></span></p>
+      <p><strong>Jenis Paket:</strong> <span id="paket"></span></p>
+      <p><strong>Total Pembayaran:</strong> <span id="total"></span></p>
+
+      <h4>Detail Perjalanan:</h4>
+      <ul id="perjalananList"></ul>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

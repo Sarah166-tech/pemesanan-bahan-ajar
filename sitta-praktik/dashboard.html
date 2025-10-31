@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SITTA UT</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+  <header class="dashboard-header">
+    <h2 id="greeting"></h2>
+    <p id="userInfo"></p>
+  </header>
+
+  <main class="dashboard-container">
+    <h3>Menu Utama</h3>
+    <div class="menu-grid">
+      <a href="stok.html" class="menu-card">📘 Informasi Bahan Ajar</a>
+      <a href="tracking.html" class="menu-card">📦 Tracking Pengiriman</a>
+      <a href="#" class="menu-card" id="laporanBtn">📊 Laporan</a>
+      <a href="#" class="menu-card" id="historiBtn">🕓 Histori Transaksi</a>
+    </div>
+  </main>
+
+  <div id="laporanModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Laporan Bahan Ajar</h3>
+      <ul>
+        <li>Monitoring Progress DO Bahan Ajar</li>
+        <li>Rekap Bahan Ajar</li>
+      </ul>
+      <button id="closeLaporan">Tutup</button>
+    </div>
+  </div>
+
+  <div id="historiModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Histori Transaksi</h3>
+      <p>Belum ada data transaksi.</p>
+      <button id="closeHistori">Tutup</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
